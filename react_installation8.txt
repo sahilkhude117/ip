@@ -1,0 +1,26 @@
+# Install Node.js (once)
+https://nodejs.org
+
+# Create React project
+npx create-react-app myapp
+
+# Go inside project
+cd myapp
+
+# Start development server
+npm start
+
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import App from './App';
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<App />);
+
+function Welcome(props) {
+  return <h1>Hello, {props.name}</h1>;
+}
+
+export default Welcome;
+
+const element = <h1>Welcome to React</h1>;

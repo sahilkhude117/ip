@@ -1,0 +1,75 @@
+<!-- Problem Statement: Design a Web pages using CSS3 selectors, Pseudo classes, Pseudo elements. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS3 Selectors and Pseudo Classes</title>
+
+    <style>
+        /* CSS Selectors */
+        h1 {
+            color: darkblue;
+        }
+
+        .box {
+            border: 2px solid black;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        #special {
+            background-color: lightyellow;
+        }
+
+        /* Pseudo Classes */
+        a:hover {
+            color: red;
+        }
+
+        li:first-child {
+            font-weight: bold;
+        }
+
+        input:focus {
+            border-color: blue;
+        }
+
+        /* Pseudo Elements */
+        p::first-letter {
+            font-size: 30px;
+            color: green;
+        }
+
+        p::after {
+            content: " (End)";
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS3 Selectors, Pseudo Classes & Pseudo Elements</h1>
+
+    <div class="box" id="special">
+        This is a box styled using class and ID selectors.
+    </div>
+
+    <h2>List Example</h2>
+    <ul>
+        <li>First Item</li>
+        <li>Second Item</li>
+        <li>Third Item</li>
+    </ul>
+
+    <h2>Link Example</h2>
+    <a href="#">Hover over this link</a>
+
+    <h2>Input Example</h2>
+    <input type="text" placeholder="Click to focus">
+
+    <h2>Paragraph Example</h2>
+    <p>This paragraph demonstrates pseudo elements.</p>
+
+</body>
+</html>

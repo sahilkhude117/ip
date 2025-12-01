@@ -1,0 +1,50 @@
+<!-- Problem Statement: To Create a web page using JavaScript Validations, Arrays, String and Date function. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Validation & Functions</title>
+</head>
+
+<body>
+
+<h2>Form Validation</h2>
+
+<form onsubmit="return validateForm()">
+    <label>Name:</label>
+    <input type="text" id="name">
+    <br><br>
+    <input type="submit" value="Submit">
+</form>
+
+<p id="output"></p>
+
+<script>
+    // Array
+    const subjects = ["HTML", "CSS", "JavaScript"];
+
+    // String & Date function in use
+    function showInfo() {
+        let today = new Date();
+        let msg = "Subjects: " + subjects.join(", ");
+        msg += "<br>Today's Date: " + today.toDateString();
+        msg += "<br>Uppercase Example: " + "internet programming".toUpperCase();
+        document.getElementById("output").innerHTML = msg;
+    }
+
+    // Validation
+    function validateForm() {
+        let name = document.getElementById("name").value;
+
+        if (name === "") {
+            alert("Name cannot be empty");
+            return false;
+        }
+
+        showInfo();
+        return false; 
+    }
+</script>
+
+</body>
+</html>

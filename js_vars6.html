@@ -1,0 +1,65 @@
+<!-- Problem Statement: Design a web page using JavaScript Variables, Operators, Conditions, Loops, Functions, Events, Classes, and Objects. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Features</title>
+</head>
+
+<body>
+
+<h1>JavaScript Demo</h1>
+
+<button onclick="showResult()">Click Me</button>
+
+<p id="output"></p>
+
+<script>
+    // Variables
+    let a = 10;
+    let b = 5;
+
+    // Operators
+    let sum = a + b;
+
+    // Object
+    const student = {
+        name: "Sahil",
+        marks: 90
+    };
+
+    // Class
+    class Person {
+        constructor(name) {
+            this.name = name;
+        }
+        greet() {
+            return "Hello " + this.name;
+        }
+    }
+
+    // Function + Event
+    function showResult() {
+        let message = "";
+
+        // Condition
+        if (sum > 10) {
+            message += "Sum is greater than 10.<br>";
+        }
+
+        // Loop
+        for (let i = 1; i <= 3; i++) {
+            message += "Loop count: " + i + "<br>";
+        }
+
+        const p = new Person("John");
+
+        message += "Student: " + student.name + "<br>";
+        message += p.greet();
+
+        document.getElementById("output").innerHTML = message;
+    }
+</script>
+
+</body>
+</html>
